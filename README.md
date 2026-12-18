@@ -1,5 +1,7 @@
 # PerturbDigger
 
+> News: This work has been accepted as a poster by **ICLR2027.**
+
 PerturbDigger is a PyTorch implementation of perturbation prediction and mechanistic subgraph discovery on partially trusted prior graphs. The repository includes a lightweight demo dataset and a complete Adamson pipeline built around Reactome pathway structure.
 
 <img src="PerturbDigger.png">
